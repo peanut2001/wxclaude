@@ -502,5 +502,19 @@
         "source": "",
         "published_at": "2026-12-01T06:30:00+00:00",
         "archived_at": "2026-12-01T17:15:34.872027+00:00"
+    },
+    "https://www.msn.com/zh-cn/news/other/不到5小时-claude找到一颗新候选矮行星/ar-AA2jac9p": {
+        "title": "不到5小时，Claude找到一颗新候选矮行星",
+        "file": "doc/2026-12-08/不到5小时，Claude找到一颗新候选矮行星.md",
+        "source": "",
+        "published_at": "2026-12-08T21:32:48+00:00",
+        "archived_at": "2026-12-09T12:36:25.584102+00:00"
+    },
+    "https://www.teepr.com/1965532/teepr/claude-google-sheets-tips/": {
+        "title": "Claude Google Sheets 教學：20招讓AI「寫公式、清資料」",
+        "file": "doc/2026-12-08/Claude Google Sheets 教學：20招讓AI「寫公式、清資料」.md",
+        "source": "",
+        "published_at": "2026-12-08T17:14:00+00:00",
+        "archived_at": "2026-12-09T12:36:25.584102+00:00"
     }
 }
