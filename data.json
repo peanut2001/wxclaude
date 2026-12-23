@@ -551,5 +551,19 @@
         "source": "",
         "published_at": "2026-12-20T12:50:00+00:00",
         "archived_at": "2026-12-21T07:06:12.087677+00:00"
+    },
+    "https://applealmond.com/posts/337044": {
+        "title": "Anthropic 官方分享 Claude Opus 5.6 提示詞指南！8 技巧節省用量、減少重複測試",
+        "file": "doc/2026-12-22/Anthropic 官方分享 Claude Opus 5.6 提示詞指南！8 技巧節省用量、減少重複測試.md",
+        "source": "",
+        "published_at": "2026-12-22T18:53:00+00:00",
+        "archived_at": "2026-12-23T07:04:10.003537+00:00"
+    },
+    "https://www.demandgenreport.com/industry-news/news-brief/typeform-brings-workflows-to-chatgpt-claude/55975/": {
+        "title": "Typeform Brings Workflows to ChatGPT, Claude",
+        "file": "doc/2026-12-22/Typeform Brings Workflows to ChatGPT, Claude.md",
+        "source": "",
+        "published_at": "2026-12-22T12:00:00+00:00",
+        "archived_at": "2026-12-23T07:04:10.003537+00:00"
     }
 }
